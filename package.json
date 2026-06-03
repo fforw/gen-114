@@ -7,6 +7,7 @@
     "dependencies": {
         "domready": "^1.0.8",
         "performance-now": "^2.1.0",
+        "prando": "^6.0.1",
         "simplex-noise": "^4.0.3"
     },
     "devDependencies": {
